@@ -2,7 +2,7 @@
 
 **Who had the closest statistical profile to LeBron James, Stephen Curry and Nikola Jokić in 2024–25?** I compared 374 players across ten box score statistics using cosine similarity. The closest matches were Cade Cunningham for James, Donovan Mitchell for Curry and Giannis Antetokounmpo for Jokić.
 
-[Explore the notebook](m3.ipynb) · [View all 30 rankings](results/top_10.csv) · [Read the original article](https://medium.com/@SYChaudhry/which-nba-players-are-most-similar-a-data-science-similarity-analysis-9b6f34453c79)
+[Explore the notebook](nba_player_similarity_analysis.ipynb) · [View all 30 rankings](results/top_10.csv) · [Read the original article](https://medium.com/@SYChaudhry/which-nba-players-are-most-similar-a-data-science-similarity-analysis-9b6f34453c79)
 
 ![Five nearest matches per player. Cunningham leads for James at 0.99847, Mitchell for Curry at 0.99957 and Antetokounmpo for Jokić at 0.99630.](results/closest_matches.png)
 
@@ -35,7 +35,7 @@ Tested with Python 3.13.9. From the repository root on macOS or Linux, run
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m jupyterlab m3.ipynb
+python -m jupyterlab nba_player_similarity_analysis.ipynb
 ```
 
 On Windows PowerShell, create the environment with `py -3.13 -m venv .venv` and activate it with `.\.venv\Scripts\Activate.ps1`. Then run the last two commands above.
